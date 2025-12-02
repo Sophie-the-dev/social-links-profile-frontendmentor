@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+body{
+    background-color: #141414;
+    width:1440px;
+    height:960px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    border-radius: 12px;
+    padding: 40px;
+    width: 384px;
+    height: 611px;
+    background-color: #1F1F1F;
+}
+.main-info{
+    width:304px;
+    height:215px;
+    
+}
+.name-n-addr{
+    width: 304px;
+    height: 61px;
+    align-items: center;
+    padding-top: 24px;
+}
+p{
+   padding-top: 5px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 150%;
+    text-align: center;
+    font-family: Inter;
+    color:#C4F82A;
+    
+}
+.description{
+    font-family:Inter;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    text-align: center;
+    color:white;
+    padding-top: 49px;
+}
+img{
+    padding-left: 108px;
+}
+h1{
+    font-family:Inter;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 150%;
+    text-align: center;
+    color: white;
+}
+.socials{
+    margin-top: 30px;
+    width: 304px;
+    height: 289px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 12px;
+    width: 304px;
+    height: 45px;
+    background-color:#333333;
+    color: white;
+    font-family:Inter;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 150%;
+}
+a:hover{
+    background-color: #C4F82A;
+    color:#333333;
+    transition: 0.5s ease-in;
+}
